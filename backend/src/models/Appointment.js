@@ -1,0 +1,1 @@
+import mongoose from 'mongoose';export default mongoose.model('Appointment',new mongoose.Schema({userId:{type:mongoose.Schema.Types.ObjectId,ref:'User'},doctorId:{type:mongoose.Schema.Types.ObjectId,ref:'Doctor'},date:String,time:String,status:{type:String,default:'Booked'}},{timestamps:true}));
